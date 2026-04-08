@@ -1,0 +1,55 @@
+
+body{
+    margin: 0;
+    background-image: url(./Imagens/navio-viking.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+h1{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: gold;
+    font-size: medium;
+    position: relative;
+    top: 40px;
+}
+#rag{
+    width: 10%;
+    position: relative;
+    top:   325px;
+    left: 100px;
+}
+#esc{
+    width: 7%;
+    position: relative;
+    top: 480px;
+    right: 18px;
+}
+.card{
+    text-align: center;
+    padding-top: 100px;
+}
+.atributos{
+    align-items: center;
+    font-weight: 100;
+    color: snow;
+    font-size: smaller;
+    position: relative;
+    bottom: 238px;
+    right: 100px;
+}
+.oto{
+    align-items: center;
+    font-weight: 100;
+    color: snow;
+    font-size: small;
+    position: relative;
+    bottom:  7px;
+    left: 0px;
+}
+#carta{
+    width: 20%;
+    
+}
+
+
